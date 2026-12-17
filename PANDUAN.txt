@@ -1,0 +1,9 @@
+TAT INTEGRA SOLUTION — WEBSITE V1.0
+1. Ekstrak ZIP. Buka index.html di browser untuk preview lokal.
+2. Edit assets/config.js: isi whatsapp dengan kode negara dan nomor tanpa +, email resmi, alamat. Form membuat draf dan membuka WhatsApp/email; tidak mengirim otomatis atau menyimpan data.
+3. Ganti logo.png dengan master logo resmi. Saat ini menggunakan potongan raster brand board yang disetujui. Font Montserrat/Inter digunakan jika tersedia; fallback Arial. Untuk font konsisten, pasang file font berlisensi dan @font-face.
+4. Perbarui portofolio, partner, profil, kontak, kebijakan privasi sebelum publikasi. Jangan mengklaim proyek atau mitra yang belum dikonfirmasi.
+5. Hostinger: pilih hosting yang menyediakan File Manager, hubungkan domain, buka direktori root domain (umumnya public_html). Rumahweb: gunakan File Manager panel hosting, pilih document root domain (umumnya public_html). Upload isi folder website, bukan folder induknya. Ekstrak bila upload ZIP. Pastikan index.html berada langsung di document root. Backup file lama terlebih dahulu.
+6. Aktifkan SSL/HTTPS melalui panel, cek semua menu dan formulir di desktop/mobile, uji WhatsApp/email dengan kontak resmi. Tidak perlu PHP, Node.js atau database. Nama menu panel dapat berbeda menurut paket.
+7. Insight dapat diedit langsung di insight.html. Untuk CMS atau pengiriman formulir server, diperlukan pengembangan tambahan.
+8. Setelah domain aktif, siapkan sitemap.xml dengan URL final, canonical, Search Console dan kebijakan privasi final. Jangan publikasi prototype sebagai situs final sebelum data dan izin profesi diperiksa.
