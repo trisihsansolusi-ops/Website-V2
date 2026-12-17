@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="435"
+   height="230"
+   viewBox="0 0 435 230"
+   version="1.1"
+   id="svg11"
+   sodipodi:docname="icon-primary.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs11" />
+  <sodipodi:namedview
+     id="namedview11"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <g
+     transform="translate(-232 -30)"
+     id="g11">
+    <g
+       fill="#C9A24B"
+       id="g5">
+      <path
+         d="M347 87 379 71 379 107 347 107Z"
+         id="path1" />
+      <path
+         d="M389 66 421 49 421 107 389 107Z"
+         id="path2" />
+      <path
+         d="M430 46 452 35 473 46 473 107 430 107Z"
+         id="path3" />
+      <path
+         d="M482 50 515 67 515 107 482 107Z"
+         id="path4" />
+      <path
+         d="M524 71 556 87 556 107 524 107Z"
+         id="path5" />
+    </g>
+    <g
+       fill="#0F2944"
+       id="g10">
+      <path
+         d="M265 115H404Q411 115 408 121L396 138Q393 143 387 143H348V225L328 245H306V143H241L256 119Q259 115 265 115Z"
+         id="path6" />
+      <path
+         d="M433 122Q449 104 464 122L495 166 461 175 449 156 432 183 377 209Z"
+         id="path7" />
+      <path
+         d="M473 198 509 184 543 245H510Q503 245 498 238Z"
+         id="path8" />
+      <path
+         d="M496 115H632Q641 115 645 121L658 143H593V154L552 158V143H513Q507 143 503 137L492 121Q489 115 496 115Z"
+         id="path9" />
+      <path
+         d="M552 172 593 161V245H552Z"
+         id="path10" />
+    </g>
+    <path
+       fill="#C9A24B"
+       d="M335 251C397 197 472 161 628 155 531 167 458 197 406 240 397 247 391 251 382 251Z"
+       id="path11" />
+  </g>
+</svg>
